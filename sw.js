@@ -1,5 +1,5 @@
 // かなつなぎ Service Worker — シェルをまるごとキャッシュしてオフラインでも遊べるように
-const VERSION = '46efa162f1';
+const VERSION = '177f1ad56d';
 const CACHE = 'kanatsunagi-' + VERSION;
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon-180.png', './favicon.svg'];
